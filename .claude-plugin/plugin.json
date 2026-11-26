@@ -1,0 +1,10 @@
+{
+  "name": "pair-demo",
+  "description": "Record a narrated demo video of a web app feature: real browser steps, a natural local voice, readable subtitles, sharp MP4. Fully local and free.",
+  "version": "1.0.0",
+  "author": { "name": "MouradMahgoub" },
+  "repository": "https://github.com/MouradMahgoub/pair-demo-kit",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": ["demo", "video", "playwright", "tts", "subtitles"]
+}

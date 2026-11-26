@@ -1,0 +1,14 @@
+{
+  "name": "pair-demo-kit",
+  "owner": { "name": "MouradMahgoub" },
+  "metadata": { "description": "Narrated demo videos of web app features, made by Claude Code" },
+  "plugins": [
+    {
+      "name": "pair-demo",
+      "source": "./",
+      "description": "Record a narrated demo video of a web app feature: real browser steps, a natural local voice, readable subtitles, sharp MP4. Fully local and free.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

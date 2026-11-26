@@ -1,0 +1,8 @@
+[
+  { "id": "intro", "text": "", "say": "Here's a quick tour of a simple to-do list." },
+  { "id": "add", "text": "Type a task and press Enter", "sub": "Each one is added to the list", "say": "Type a task and press Enter. Let's add three: groceries, the bank, and the dentist." },
+  { "id": "done", "text": "Tick a task when it's done", "say": "Called the bank? Tick it off." },
+  { "id": "active", "text": "Active shows only what's left", "say": "The Active filter shows only what's still left to do." },
+  { "id": "clear", "text": "Clear completed removes finished tasks", "sub": "The counter shows what's left", "say": "Back to all tasks. Clear completed removes the finished ones, and the counter shows two left." },
+  { "id": "outro", "text": "", "say": "That's it. Add a task, tick it off, and clear the finished ones." }
+]
